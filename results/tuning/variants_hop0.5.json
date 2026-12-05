@@ -1,0 +1,95 @@
+{
+  "prosodic": {
+    "konservativ": {
+      "params": {
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 20
+      },
+      "ua": 0.4393,
+      "std": 0.0478
+    },
+    "cv_optimum": {
+      "params": {
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "ua": 0.4591,
+      "std": 0.0476
+    },
+    "expressiv": {
+      "params": {
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 1
+      },
+      "ua": 0.4522,
+      "std": 0.0492
+    },
+    "_se_toleranz": 0.0213
+  },
+  "spectral": {
+    "konservativ": {
+      "params": {
+        "alpha": 0.1,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ]
+      },
+      "ua": 0.5335,
+      "std": 0.0554
+    },
+    "cv_optimum": {
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          128,
+          64
+        ]
+      },
+      "ua": 0.5474,
+      "std": 0.0373
+    },
+    "expressiv": {
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          256,
+          128
+        ]
+      },
+      "ua": 0.5291,
+      "std": 0.05
+    },
+    "_se_toleranz": 0.0167
+  },
+  "voice_quality": {
+    "konservativ": {
+      "params": {
+        "C": 0.1,
+        "gamma": 0.01
+      },
+      "ua": 0.4119,
+      "std": 0.0491
+    },
+    "cv_optimum": {
+      "params": {
+        "C": 1.0,
+        "gamma": 0.01
+      },
+      "ua": 0.4263,
+      "std": 0.0581
+    },
+    "expressiv": {
+      "params": {
+        "C": 10.0,
+        "gamma": 0.1
+      },
+      "ua": 0.4056,
+      "std": 0.0375
+    },
+    "_se_toleranz": 0.026
+  }
+}

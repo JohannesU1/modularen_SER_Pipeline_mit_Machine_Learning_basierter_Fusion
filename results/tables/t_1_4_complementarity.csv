@@ -1,0 +1,10 @@
+Kennzahl,Aussageebene,Segmentebene
+Orakel-Obergrenze (>= 1 Modul korrekt),0.8355140186915888,0.7913894324853229
+Alle 3 Module gleichzeitig korrekt,0.31962616822429907,0.24344422700587084
+Alle 3 Module gleichzeitig falsch,0.16448598130841122,0.2086105675146771
+Exklusiv nur Prosodisch korrekt,0.0691588785046729,0.08571428571428572
+Exklusiv nur Spektral korrekt,0.11401869158878504,0.13463796477495107
+Exklusiv nur Voice Quality korrekt,0.04299065420560748,0.060665362035225046
+Übereinstimmung Prosodisch vs. Spektral,0.5570093457943925,0.4669275929549902
+Übereinstimmung Prosodisch vs. Voice Quality,0.5271028037383177,0.4528375733855186
+Übereinstimmung Spektral vs. Voice Quality,0.5383177570093458,0.487279843444227

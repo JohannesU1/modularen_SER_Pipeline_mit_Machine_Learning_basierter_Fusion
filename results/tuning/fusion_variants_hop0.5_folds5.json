@@ -1,0 +1,50 @@
+{
+  "hop": 0.5,
+  "fusion_inner_folds": 5,
+  "pause_sec": 1.5,
+  "best_alpha": 0.2,
+  "alpha_comparison": {
+    "0.2": 0.5268,
+    "0.5": 0.5258,
+    "0.8": 0.5215
+  },
+  "variants": {
+    "konservativ": {
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 250,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      "ua": 0.5152,
+      "std": 0.0577,
+      "n_leaves": 27,
+      "missing_emotions": ""
+    },
+    "cv_optimum": {
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 80,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      "ua": 0.5268,
+      "std": 0.0625,
+      "n_leaves": 200,
+      "missing_emotions": ""
+    },
+    "expressiv": {
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 5,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      "ua": 0.5088,
+      "std": 0.056,
+      "n_leaves": 577,
+      "missing_emotions": ""
+    }
+  },
+  "_se_toleranz": 0.0279
+}

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Starke (Full) vs. schwache (Medium) Intensität inkl. Neutral (streng gepaart, 87+35 je Teilmenge, mit Linguistik)}
+\label{tab:2_3_intensity_paired}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Modell & variant\_id & Full\_UA & Full\_F1 & Full\_WA & Medium\_UA & Medium\_F1 & Medium\_WA & $\Delta$UA\_Full\_Med \\
+\midrule
+Baseline & PO\_SO\_VO\_FO & 0.3456 & 0.2636 & 0.3279 & 0.3047 & 0.2446 & 0.2377 & 0.0408 \\
+TopEmo Tree (Orig) & PE\_SO\_VO\_FK & 0.3946 & 0.3237 & 0.3607 & 0.3468 & 0.2540 & 0.2623 & 0.0477 \\
+TopEmo Tree (Noise) & PE\_SE\_VK\_FK & 0.3944 & 0.2880 & 0.3443 & 0.3019 & 0.1939 & 0.2295 & 0.0925 \\
+TopEmo EMA (Orig) & PE\_SK\_VO\_FEMA & 0.3551 & 0.2618 & 0.3197 & 0.2868 & 0.2196 & 0.2049 & 0.0682 \\
+TopEmo EMA (Noise) & PO\_SK\_VO\_FEMA & 0.3999 & 0.3341 & 0.4098 & 0.3217 & 0.2711 & 0.2787 & 0.0782 \\
+TopOOD (ohne Ling.) & PO\_SE\_VE\_FO & 0.4127 & 0.3484 & 0.4098 & 0.3568 & 0.2793 & 0.3197 & 0.0560 \\
+TopOOD (mit Ling.) & PK\_SE\_VO\_FO & 0.4308 & 0.3507 & 0.3934 & 0.3784 & 0.2604 & 0.2787 & 0.0524 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

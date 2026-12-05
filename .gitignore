@@ -1,0 +1,45 @@
+# ============================================================================
+# 1. Externe Download-Pakete (werden separat per Download-Link bereitgestellt)
+# ============================================================================
+models/*
+!models/.gitkeep
+cache/*
+!cache/.gitkeep
+data/emodb/*
+!data/emodb/.gitkeep
+data/basis-global-emotions/wavs/*
+!data/basis-global-emotions/wavs/.gitkeep
+data/basis-global-emotions/*.parquet
+data/Eigene_Noise/*
+!data/Eigene_Noise/.gitkeep
+data/raw_parquet/
+
+# Audiodateien & Binärarchive allgemein ausschließen
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.parquet
+*.npz
+*.joblib
+
+# ============================================================================
+# 2. Lokale Hilfsskripte & Arbeitsartefakte (nicht Teil des Abgabe-Repos)
+# ============================================================================
+scripts/import_hf_data.py
+results/EVALUATION_REPORT.md
+results/sweep_overnight.log
+results/logs/
+
+# ============================================================================
+# 3. Python-, Virtuelle-Umgebungs- & Editor-Artefakte
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{In-Domain-Sieger \& Baseline auf basis-global-emotions (strict vs. extended, ohne Linguistik)}
+\label{tab:2_1_ood_indomain}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Modell & variant\_id & hop & alpha & strict\_UA & strict\_F1 & strict\_WA & ext\_UA & ext\_F1 & ext\_WA & $\Delta$UA\_ext\_strict \\
+\midrule
+Baseline & PO\_SO\_VO\_FO & 0.5000 & 0.2000 & 0.3003 & 0.2526 & 0.2659 & 0.3016 & 0.2425 & 0.2670 & 0.0013 \\
+TopEmo Tree (Orig) & PE\_SO\_VO\_FK & 0.5000 & 0.8000 & 0.3152 & 0.2734 & 0.2775 & 0.3144 & 0.2603 & 0.2760 & -0.0008 \\
+TopEmo Tree (Noise) & PE\_SE\_VK\_FK & 0.2500 & 0.2000 & 0.3120 & 0.2321 & 0.2659 & 0.3138 & 0.2275 & 0.2534 & 0.0017 \\
+TopEmo EMA (Orig) & PE\_SK\_VO\_FEMA & 0.5000 & 0.8000 & 0.2996 & 0.2489 & 0.2717 & 0.2865 & 0.2224 & 0.2579 & -0.0131 \\
+TopEmo EMA (Noise) & PO\_SK\_VO\_FEMA & 0.2500 & 0.2000 & 0.3392 & 0.2993 & 0.3237 & 0.3202 & 0.2591 & 0.2986 & -0.0191 \\
+TopOOD (ohne Ling.) & PO\_SE\_VE\_FO & 0.7500 & 0.2000 & 0.3863 & 0.3350 & 0.3584 & 0.3858 & 0.3189 & 0.3439 & -0.0005 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
